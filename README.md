@@ -31,12 +31,10 @@ The documentation provides details for endpoints, authentication, parameters, an
 
 ---
 
-## 🧠 What’s Included
+##  What’s Included
 
 - ✅ **Postman Collection:** `NewZenler_API.postman_collection.json`  
-- ✅ **Environment File:** `NewZenler_API_Env.postman_environment.json`  
 - ✅ **Test Scripts:** Automated tests using `pm.test()` and assertions.  
-- ✅ **Sample Data:** Example payloads for user creation and updates.  
 - ✅ **API Documentation Link** (for reference)
 
 ---
